@@ -1,0 +1,27 @@
+{
+  "trackId": "fundamentos-web",
+  "releases": [
+    {
+      "artifactId": "academy-2027:fundamentos-web:w01:s01:practice",
+      "version": 6,
+      "sourceManifestSha256": "8f3dabf9d36550db23df9e9bc0f72e6b7870f531ed43a57556c2068109520364",
+      "packageSha256": "56a4fd80d8bea82d86982f5c4704d50b96f27e384a70534ec7194c8e4ad29d0d",
+      "packageName": "practica-v6.zip",
+      "files": 11,
+      "publicationApproved": true,
+      "trackId": "fundamentos-web",
+      "editionId": "academy-2027",
+      "week": 1,
+      "sessionId": "academy-2027:fundamentos-web:w01:s01",
+      "approvedForPublication": true,
+      "publicationStatus": "published",
+      "runtimes": [
+        {
+          "name": "python",
+          "version": "3.12"
+        }
+      ],
+      "folderPath": "2027/semana-01-html-semantico/practica-01-horario-de-la-asociacion"
+    }
+  ]
+}

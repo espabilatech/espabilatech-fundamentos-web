@@ -1,8 +1,8 @@
 # Fundamentos Web — EspabilaTech
 
-Itinerario de 26 semanas. Las prácticas se publicarán de forma progresiva; cada semana incluirá instrucciones, código inicial, solución y criterios de aceptación.
+La secuencia de 26 semanas que sigue es una propuesta orientativa, no un calendario aprobado. Solo la práctica piloto de Semana 1 está disponible actualmente.
 
-## Plan
+## Propuesta de itinerario
 
 1. HTML semántico y primer commit con Git.
 2. Enlaces, imágenes, rutas y repositorios remotos.
@@ -31,7 +31,8 @@ Itinerario de 26 semanas. Las prácticas se publicarán de forma progresiva; cad
 25. Pruebas básicas y depuración.
 26. Proyecto integrador y revisión.
 
+## Práctica piloto disponible
 
-## Cómo participar
+Semana 1 · HTML semántico y primera entrega web. Consulta [las instrucciones de la práctica](./2027/semana-01-html-semantico/README.md) y descarga el ZIP enlazado desde allí.
 
-Cuando esté disponible una semana, consulta su README, trabaja en `starter/`, verifica los criterios de aceptación y compara después con `solution/`.
+El paquete incluye el starter y las instrucciones; el alumno lo importa en su propio repositorio. La práctica no contiene una solución del instructor.

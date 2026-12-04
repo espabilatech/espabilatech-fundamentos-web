@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "revision": "academy-2027-initial-distribution-map-v1",
+  "scenarios": {
+    "official": [
+      {
+        "practiceId": "academy-2027:fundamentos-web:w01:s01:practice",
+        "version": 6,
+        "sha256": "8f3dabf9d36550db23df9e9bc0f72e6b7870f531ed43a57556c2068109520364",
+        "path": "2027/semana-01-html-semantico/practica-01-horario-de-la-asociacion",
+        "runtimes": [
+          {
+            "name": "python",
+            "version": "3.12"
+          }
+        ]
+      }
+    ],
+    "learner": []
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "artifactId": "academy-2027:fundamentos-web:w01:s01:practice",
+  "version": 6,
+  "sourceManifestSha256": "8f3dabf9d36550db23df9e9bc0f72e6b7870f531ed43a57556c2068109520364",
+  "packageSha256": "56a4fd80d8bea82d86982f5c4704d50b96f27e384a70534ec7194c8e4ad29d0d",
+  "publicationStatus": "candidate",
+  "approvedForPublication": false,
+  "notice": "Local candidate only. Do not publish until CORE has exact educational and publication approvals."
+}
